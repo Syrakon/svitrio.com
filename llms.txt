@@ -1,0 +1,36 @@
+# Svitrio
+
+> Svitrio is a self-hostable operator console for multi-tenant SaaS: one admin for the content, billing, members, AI surface, tickets and plugins of every project you operate. Built by Syrakon, a small Barcelona studio. The name is Spanish wordplay — "es vitrio" / "is glass" — because you should be able to see through the system to what is happening underneath.
+
+## What it is
+- Two scopes in one admin: per-project editorial work (`/p/[id]/…`) and cross-tenant operator operations (`/operator/…`), plus a unified tickets inbox that cuts across every project.
+- Multi-tenant from day one: a single install serves many projects, each behind its own resolved context enforced by middleware.
+- Source of truth stays in your repository, not the dashboard.
+
+## Modules
+- Core (always on): Content, Members & Roles, Auth, AI.
+- Opt-in per tenant via the Plugin Manager: Billing, Translations, Insights, Ticketing. A disabled module returns 404, indistinguishable from one that was never built.
+- A community plugin marketplace (publish and install third-party plugins, open to every plan) is coming soon.
+
+## AI
+- Bring-your-own-key: each project owns its provider catalogue, API keys sealed AES-256-GCM at rest.
+- Exposed as a Model Context Protocol (MCP) server with OAuth 2.1 + Dynamic Client Registration.
+- Inline actions: translate_page, summarize_page, generate_alt_text.
+
+## Pricing (EUR, excl. VAT)
+- Solo — €8/mo — up to 3 projects, core modules, official support.
+- Teams — €12/user/mo — up to 5 projects, core + early-access plugins.
+- Business — €35/user/mo — up to 10 projects, 50% of the plugin catalogue.
+- Business+ — €75/user/mo — up to 25 projects, 80% of the plugin catalogue.
+- Enterprise — contact — unlimited projects, the reserved specialist plugins, SLA, self-host or dedicated.
+
+## Links
+- Home: https://svitrio.com
+- Operator console (sign in): https://admin.svitrio.com
+- Privacy Policy: https://svitrio.com/privacy.html
+- Terms of Service: https://svitrio.com/terms.html
+- Cookie Policy: https://svitrio.com/cookies.html
+
+## Contact
+- Email: hello@svitrio.com
+- Company: Syrakon — Barcelona, Spain

@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout · svitrio</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+  :root{--bg:#0b0c0e;--fg:#e9ebee;--mut:#9aa0a6;--accent:#5ed0c0;--border:#23262b}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;display:grid;place-items:center;background:var(--bg);color:var(--fg);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .box{max-width:420px;padding:44px 28px;text-align:center}
+  .brand{font-weight:700;letter-spacing:-.02em;font-size:20px;margin-bottom:30px}
+  .brand b{color:var(--accent)}
+  .spin{width:34px;height:34px;margin:0 auto 22px;border:3px solid var(--border);
+    border-top-color:var(--accent);border-radius:50%;animation:s .8s linear infinite}
+  @keyframes s{to{transform:rotate(360deg)}}
+  h1{font-size:19px;margin:0 0 8px;font-weight:600}
+  p{color:var(--mut);margin:0;font-size:14px}
+  a{color:var(--accent);text-decoration:none}
+  #err{display:none}
+</style>
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Svitrio">
+<meta property="og:title" content="Checkout · svitrio">
+<meta property="og:url" content="https://svitrio.com/checkout/">
+<meta property="og:locale" content="en">
+<meta property="og:image" content="https://svitrio.com/og.png?v=2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Checkout · svitrio">
+<meta name="twitter:image" content="https://svitrio.com/og.png?v=2"></head>
+<body>
+  <div class="box">
+    <div class="brand">svitri<b>o</b></div>
+    <div id="loading">
+      <div class="spin"></div>
+      <h1>Opening secure checkout…</h1>
+      <p>A Paddle payment window will appear in a moment.</p>
+    </div>
+    <div id="err">
+      <h1>Nothing to check out</h1>
+      <p>Pick a plan at <a href="/">svitrio.com</a> to get started.</p>
+    </div>
+  </div>
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <script>
+    (function(){
+      // Payments paused: never open the Paddle checkout on the marketing site.
+      var l=document.getElementById('loading');
+      if(l){l.textContent='Signups are paused right now — check back soon.';}
+    })();
+  </script>
+
+
+</body></html>

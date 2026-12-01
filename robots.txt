@@ -1,0 +1,9 @@
+# svitrio.com
+User-agent: *
+Allow: /
+
+# The operator console lives on a separate host (admin.svitrio.com) and is
+# not part of this site.
+
+# LLM-readable summary: https://svitrio.com/llms.txt
+Sitemap: https://svitrio.com/sitemap.xml
