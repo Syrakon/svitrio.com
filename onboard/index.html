@@ -166,7 +166,7 @@
       var session = null, poll = null;
       function fail() { show('error'); }
       function api(path, opts) {
-        return fetch('/cloud' + path, opts).then(function (r) {
+        return fetch('https://cloud.svitrio.com' + path, opts).then(function (r) {
           return r.json().then(function (j) { return { ok: r.ok, status: r.status, j: j }; });
         });
       }
